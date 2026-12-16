@@ -1,0 +1,636 @@
+<HTML>
+<!--
+  Cadence Liberate (v. 23.2.3.090.isr13) was used to create this file.
+  Dr. David Junkin of Cadence Design Systems has kindly provided a waiver so that we
+  may make public the work product of Cadence tools that we use under an academic license.
+  We thank Cadence for allowing this IP to be made publicly available for use by researchers in this manner.
+--><BODY TEXT="#000000"  LINK="#0000FF" VLINK="#0000FF" ALINK="#00FFFF"><TABLE BORDER=0 CELLSPACING=0 CELLPADDING=5 WIDTH=100%>
+<TR align=center><th align=left><H1><font size=+3>ICGX3_ASAP7_75T_R</font></H1></th>
+<TR align=center><th align=left></th><th align=right><h5><em><A>asap7sc7p5t_SEQ_RVT_FF_261214 Cell Library: Process PVT_0P77V_0C, Voltage 0.77, Temp 0.00 </A></em></h5></th></TR>
+</TABLE>
+<HR>
+<BR>
+<TABLE BORDER=0 CELLSPACING=0 CELLPADDING=0 WIDTH=100%>
+<TR ALIGN=LEFT VALIGN=TOP><TH><FONT SIZE=+2><B>Truth Table</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4>
+<TR valign=middle><TH colspan=3><font size=3>INPUT</font></TH>
+<TH colspan=1><font size=3>OUTPUT</font></TH>
+<TR><Th>CLK</Th><Th>ENA</Th><Th>SE</Th><Th>GCLK</Th></TR>
+<TR><Th><font size=2>0</font></Th><Th><font size=2>x</font></Th><Th><font size=2>x</font></Th><Th><font size=2>0</font></Th></TR>
+<TR><Th><font size=2>1</font></Th><Th><font size=2>x</font></Th><Th><font size=2>x</font></Th><Th><font size=2>GCLK</font></Th></TR>
+</TABLE>
+</TR></TABLE>
+<BR>
+<FONT SIZE=+2><B>Footprint</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=60%>
+<TR valign=middle><TH>Cell Name</TH><TH>Area</TH></TR>
+<TR><TH><FONT>ICGx3_ASAP7_75t_R</FONT></TH>
+<TD align=center>0.29160</TD></TR>
+</TABLE>
+<BR>
+<BR>
+<FONT SIZE=+2><B>Pin Capacitance Information</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH>
+<TH colspan=3>Pin Cap(ff) </TH>
+<TH colspan=1>Max Cap(ff) </TH>
+</TR>
+<TR>
+<TH>CLK</TH>
+<TH>ENA</TH>
+<TH>SE</TH>
+<TH>GCLK</TH>
+</TR>
+<TR><Th><font>ICGx3_ASAP7_75t_R</font></Th>
+<TD align=center>2.42033</TD>
+<TD align=center>0.47356</TD>
+<TD align=center>0.48332</TD>
+<TD align=center>92.16000</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT SIZE=+2><B>Leakage Information</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH colspan=3>Leakage(pW)</TH>
+</TR><TR><TH>Min.</TH><TH>Avg</TH><TH>Max.</TH></TR>
+<TR><Th><font>ICGx3_ASAP7_75t_R</font></Th>
+<TD align=center>0.00000</TD>
+<TD align=center>268.21400</TD>
+<TD align=center>349.00900</TD>
+</TABLE>
+<BR>
+<!--NewPage-->
+<BR>
+<FONT SIZE=+2><B>Delay Information</B></FONT>
+<BR>
+<BR>
+<FONT><B>Delay(ps) to GCLK rising :</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Arc(Dir)</TH>
+<TH colspan=3>Delay(ps)</TH></TR><TR><TH>First</TH><TH>Mid</TH><TH>Last</TH></TR>
+<BR>
+<TR><TH rowspan=1>ICGx3_ASAP7_75t_R</TH>
+<Th><font>CLK->GCLK (RR)</font></Th>
+<TD align=center>11.84690</TD>
+<TD align=center>28.97710</TD>
+<TD align=center>114.75700</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Delay(ps) to GCLK falling :</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Arc(Dir)</TH>
+<TH colspan=3>Delay(ps)</TH></TR><TR><TH>First</TH><TH>Mid</TH><TH>Last</TH></TR>
+<BR>
+<TR><TH rowspan=1>ICGx3_ASAP7_75t_R</TH>
+<Th><font>CLK->GCLK (FF)</font></Th>
+<TD align=center>11.55140</TD>
+<TD align=center>29.52840</TD>
+<TD align=center>122.69800</TD>
+</TR>
+</TABLE>
+<BR>
+<!--NewPage-->
+<BR>
+<FONT SIZE=+2><B>Constraint Information</B></FONT>
+<BR>
+<BR>
+<FONT><B>Constraints(ps) for CLK rising :</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Check</TH><TH rowspan=2>Ref Pin(trans)</TH>
+<TH colspan=3>Reference Slew Rate(ps)</TH></TR><TR><TH> first </TH><TH> mid </TH><TH> last </TH></TR>
+<BR>
+<TR><TH rowspan=1>ICGx3_ASAP7_75t_R</TH>
+<Th><font>min_pulse_width</font></Th>
+<Th><font>CLK ()</font></Th>
+<TD align=center>9.76562</TD>
+<TD align=center>40.28320</TD>
+<TD align=center>321.04500</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Constraints(ps) for CLK falling :</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Check</TH><TH rowspan=2>Ref Pin(trans)</TH>
+<TH colspan=3>Reference Slew Rate(ps)</TH></TR><TR><TH> first </TH><TH> mid </TH><TH> last </TH></TR>
+<BR>
+<TR><TH rowspan=1>ICGx3_ASAP7_75t_R</TH>
+<Th><font>min_pulse_width</font></Th>
+<Th><font>CLK ()</font></Th>
+<TD align=center>21.97270</TD>
+<TD align=center>40.28320</TD>
+<TD align=center>321.04500</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Constraints(ps) for CLK rising (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Check</TH><TH rowspan=2>Ref Pin(trans)</TH>
+<TH rowspan=2>When</TH>
+<TH colspan=3>Reference Slew Rate(ps)</TH></TR><TR><TH> first </TH><TH> mid </TH><TH> last </TH></TR>
+<BR>
+<TR><TH rowspan=1>ICGx3_ASAP7_75t_R</TH>
+<Th><font>min_pulse_width</font></Th>
+<Th><font>CLK ()</font></Th>
+<Th><font>(ENA) + (!ENA * SE)</font></Th>
+<TD align=center>9.76562</TD>
+<TD align=center>40.28320</TD>
+<TD align=center>321.04500</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Constraints(ps) for CLK falling (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Check</TH><TH rowspan=2>Ref Pin(trans)</TH>
+<TH rowspan=2>When</TH>
+<TH colspan=3>Reference Slew Rate(ps)</TH></TR><TR><TH> first </TH><TH> mid </TH><TH> last </TH></TR>
+<BR>
+<TR><TH rowspan=2>ICGx3_ASAP7_75t_R</TH>
+<Th><font>min_pulse_width</font></Th>
+<Th><font>CLK ()</font></Th>
+<Th><font>(ENA) + (!ENA * SE)</font></Th>
+<TD align=center>21.97270</TD>
+<TD align=center>40.28320</TD>
+<TD align=center>321.04500</TD>
+</TR>
+<TR>
+<Th><font>min_pulse_width</font></Th>
+<Th><font>CLK ()</font></Th>
+<Th><font>(!ENA * !SE)</font></Th>
+<TD align=center>15.86910</TD>
+<TD align=center>40.28320</TD>
+<TD align=center>321.04500</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Constraints(ps) for ENA rising :</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Check</TH><TH rowspan=2>Ref Pin(trans)</TH>
+<TH colspan=3>Reference Slew Rate(ps)</TH></TR><TR><TH> first </TH><TH> mid </TH><TH> last </TH></TR>
+<BR>
+<TR><TH rowspan=2>ICGx3_ASAP7_75t_R</TH>
+<Th><font>hold</font></Th>
+<Th><font>CLK (R)</font></Th>
+<TD align=center>-8.59619</TD>
+<TD align=center>-23.82810</TD>
+<TD align=center>-50.11720</TD>
+</TR>
+<TR>
+<Th><font>setup</font></Th>
+<Th><font>CLK (R)</font></Th>
+<TD align=center>28.97630</TD>
+<TD align=center>37.65620</TD>
+<TD align=center>89.79200</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Constraints(ps) for ENA falling :</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Check</TH><TH rowspan=2>Ref Pin(trans)</TH>
+<TH colspan=3>Reference Slew Rate(ps)</TH></TR><TR><TH> first </TH><TH> mid </TH><TH> last </TH></TR>
+<BR>
+<TR><TH rowspan=2>ICGx3_ASAP7_75t_R</TH>
+<Th><font>hold</font></Th>
+<Th><font>CLK (R)</font></Th>
+<TD align=center>-12.97120</TD>
+<TD align=center>-21.52340</TD>
+<TD align=center>-50.38730</TD>
+</TR>
+<TR>
+<Th><font>setup</font></Th>
+<Th><font>CLK (R)</font></Th>
+<TD align=center>23.34230</TD>
+<TD align=center>30.74220</TD>
+<TD align=center>67.79300</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Constraints(ps) for ENA rising (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Check</TH><TH rowspan=2>Ref Pin(trans)</TH>
+<TH rowspan=2>When</TH>
+<TH colspan=3>Reference Slew Rate(ps)</TH></TR><TR><TH> first </TH><TH> mid </TH><TH> last </TH></TR>
+<BR>
+<TR><TH rowspan=2>ICGx3_ASAP7_75t_R</TH>
+<Th><font>hold</font></Th>
+<Th><font>CLK (R)</font></Th>
+<Th><font>!SE</font></Th>
+<TD align=center>-8.59619</TD>
+<TD align=center>-23.82810</TD>
+<TD align=center>-50.11720</TD>
+</TR>
+<TR>
+<Th><font>setup</font></Th>
+<Th><font>CLK (R)</font></Th>
+<Th><font>!SE</font></Th>
+<TD align=center>28.97630</TD>
+<TD align=center>37.65620</TD>
+<TD align=center>89.79200</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Constraints(ps) for ENA falling (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Check</TH><TH rowspan=2>Ref Pin(trans)</TH>
+<TH rowspan=2>When</TH>
+<TH colspan=3>Reference Slew Rate(ps)</TH></TR><TR><TH> first </TH><TH> mid </TH><TH> last </TH></TR>
+<BR>
+<TR><TH rowspan=2>ICGx3_ASAP7_75t_R</TH>
+<Th><font>hold</font></Th>
+<Th><font>CLK (R)</font></Th>
+<Th><font>!SE</font></Th>
+<TD align=center>-12.97120</TD>
+<TD align=center>-21.52340</TD>
+<TD align=center>-50.38730</TD>
+</TR>
+<TR>
+<Th><font>setup</font></Th>
+<Th><font>CLK (R)</font></Th>
+<Th><font>!SE</font></Th>
+<TD align=center>23.34230</TD>
+<TD align=center>30.74220</TD>
+<TD align=center>67.79300</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Constraints(ps) for SE rising :</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Check</TH><TH rowspan=2>Ref Pin(trans)</TH>
+<TH colspan=3>Reference Slew Rate(ps)</TH></TR><TR><TH> first </TH><TH> mid </TH><TH> last </TH></TR>
+<BR>
+<TR><TH rowspan=2>ICGx3_ASAP7_75t_R</TH>
+<Th><font>hold</font></Th>
+<Th><font>CLK (R)</font></Th>
+<TD align=center>-10.98630</TD>
+<TD align=center>-24.37500</TD>
+<TD align=center>-55.67380</TD>
+</TR>
+<TR>
+<Th><font>setup</font></Th>
+<Th><font>CLK (R)</font></Th>
+<TD align=center>25.89500</TD>
+<TD align=center>40.78120</TD>
+<TD align=center>92.89650</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Constraints(ps) for SE falling :</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Check</TH><TH rowspan=2>Ref Pin(trans)</TH>
+<TH colspan=3>Reference Slew Rate(ps)</TH></TR><TR><TH> first </TH><TH> mid </TH><TH> last </TH></TR>
+<BR>
+<TR><TH rowspan=2>ICGx3_ASAP7_75t_R</TH>
+<Th><font>hold</font></Th>
+<Th><font>CLK (R)</font></Th>
+<TD align=center>-15.31490</TD>
+<TD align=center>-19.21880</TD>
+<TD align=center>-43.70760</TD>
+</TR>
+<TR>
+<Th><font>setup</font></Th>
+<Th><font>CLK (R)</font></Th>
+<TD align=center>23.50590</TD>
+<TD align=center>28.43750</TD>
+<TD align=center>59.39120</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Constraints(ps) for SE rising (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Check</TH><TH rowspan=2>Ref Pin(trans)</TH>
+<TH rowspan=2>When</TH>
+<TH colspan=3>Reference Slew Rate(ps)</TH></TR><TR><TH> first </TH><TH> mid </TH><TH> last </TH></TR>
+<BR>
+<TR><TH rowspan=2>ICGx3_ASAP7_75t_R</TH>
+<Th><font>hold</font></Th>
+<Th><font>CLK (R)</font></Th>
+<Th><font>!ENA</font></Th>
+<TD align=center>-10.98630</TD>
+<TD align=center>-24.37500</TD>
+<TD align=center>-55.67380</TD>
+</TR>
+<TR>
+<Th><font>setup</font></Th>
+<Th><font>CLK (R)</font></Th>
+<Th><font>!ENA</font></Th>
+<TD align=center>25.89500</TD>
+<TD align=center>40.78120</TD>
+<TD align=center>92.89650</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Constraints(ps) for SE falling (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Timing Check</TH><TH rowspan=2>Ref Pin(trans)</TH>
+<TH rowspan=2>When</TH>
+<TH colspan=3>Reference Slew Rate(ps)</TH></TR><TR><TH> first </TH><TH> mid </TH><TH> last </TH></TR>
+<BR>
+<TR><TH rowspan=2>ICGx3_ASAP7_75t_R</TH>
+<Th><font>hold</font></Th>
+<Th><font>CLK (R)</font></Th>
+<Th><font>!ENA</font></Th>
+<TD align=center>-15.31490</TD>
+<TD align=center>-19.21880</TD>
+<TD align=center>-43.70760</TD>
+</TR>
+<TR>
+<Th><font>setup</font></Th>
+<Th><font>CLK (R)</font></Th>
+<Th><font>!ENA</font></Th>
+<TD align=center>23.50590</TD>
+<TD align=center>28.43750</TD>
+<TD align=center>59.39120</TD>
+</TR>
+</TABLE>
+<BR>
+<!--NewPage-->
+<BR>
+<FONT SIZE=+2><B>Power Information</B></FONT>
+<BR>
+<BR>
+<FONT><B>Internal switching power(fJ) to GCLK falling (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH><TH rowspan=2>Input</TH>
+<TH rowspan=2>When</TH>
+<TH colspan=3>Power(fJ)</TH></TR><TR><TH>first</TH><TH>mid</TH><TH>last</TH></TR>
+<TR><TH rowspan=4>ICGx3_ASAP7_75t_R</TH>
+<Th><font>CLK</font></Th>
+<Th><font>(ENA) + (!ENA * SE)</font></Th>
+<TD align=center>1.03108</TD>
+<TD align=center>1.05272</TD>
+<TD align=center>1.63983</TD>
+</TR>
+<TR>
+<Th><font>CLK</font></Th>
+<Th><font>(ENA) + (!ENA * SE)</font></Th>
+<TD align=center>0.31616</TD>
+<TD align=center>0.33173</TD>
+<TD align=center>1.00973</TD>
+</TR>
+<TR>
+<Th><font>CLK</font></Th>
+<Th><font>(!ENA * !SE)</font></Th>
+<TD align=center>1.29789</TD>
+<TD align=center>1.33100</TD>
+<TD align=center>1.90056</TD>
+</TR>
+<TR>
+<Th><font>CLK</font></Th>
+<Th><font>(!ENA * !SE)</font></Th>
+<TD align=center>0.69949</TD>
+<TD align=center>0.72205</TD>
+<TD align=center>1.35904</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Passive power(fJ) for CLK rising (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH>
+<TH rowspan=2>When</TH>
+</TH><TH colspan=3>Power(fJ)</TH></TR><TR><TH>first</TH><TH>mid</TH><TH>last</TH></TR>
+<TR><TH rowspan=2>ICGx3_ASAP7_75t_R</TH>
+<Th><font>(!ENA * !SE * !GCLK)</font></Th>
+<TD align=center>-0.19453</TD>
+<TD align=center>-0.19253</TD>
+<TD align=center>0.03216</TD>
+</TR>
+<TR>
+<Th><font>(!ENA * !SE * !GCLK)</font></Th>
+<TD align=center>0.33173</TD>
+<TD align=center>0.33520</TD>
+<TD align=center>0.56051</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Passive power(fJ) for CLK falling (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH>
+<TH rowspan=2>When</TH>
+</TH><TH colspan=3>Power(fJ)</TH></TR><TR><TH>first</TH><TH>mid</TH><TH>last</TH></TR>
+<TR><TH rowspan=4>ICGx3_ASAP7_75t_R</TH>
+<Th><font>(ENA * !GCLK) + (!ENA * SE * !GCLK)</font></Th>
+<TD align=center>0.86931</TD>
+<TD align=center>0.86911</TD>
+<TD align=center>1.25478</TD>
+</TR>
+<TR>
+<Th><font>(ENA * !GCLK) + (!ENA * SE * !GCLK)</font></Th>
+<TD align=center>0.24890</TD>
+<TD align=center>0.24776</TD>
+<TD align=center>0.63182</TD>
+</TR>
+<TR>
+<Th><font>(!ENA * !SE * !GCLK)</font></Th>
+<TD align=center>0.42584</TD>
+<TD align=center>0.43894</TD>
+<TD align=center>0.68396</TD>
+</TR>
+<TR>
+<Th><font>(!ENA * !SE * !GCLK)</font></Th>
+<TD align=center>-0.09985</TD>
+<TD align=center>-0.08775</TD>
+<TD align=center>0.15662</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Passive power(fJ) for ENA rising (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH>
+<TH rowspan=2>When</TH>
+</TH><TH colspan=3>Power(fJ)</TH></TR><TR><TH>first</TH><TH>mid</TH><TH>last</TH></TR>
+<TR><TH rowspan=6>ICGx3_ASAP7_75t_R</TH>
+<Th><font>(CLK * SE) + (!CLK * SE * !GCLK)</font></Th>
+<TD align=center>-0.00009</TD>
+<TD align=center>-0.00003</TD>
+<TD align=center>0.00000</TD>
+</TR>
+<TR>
+<Th><font>(CLK * SE) + (!CLK * SE * !GCLK)</font></Th>
+<TD align=center>0.07314</TD>
+<TD align=center>0.07321</TD>
+<TD align=center>0.07360</TD>
+</TR>
+<TR>
+<Th><font>(CLK * !SE)</font></Th>
+<TD align=center>0.03281</TD>
+<TD align=center>0.02735</TD>
+<TD align=center>0.14531</TD>
+</TR>
+<TR>
+<Th><font>(CLK * !SE)</font></Th>
+<TD align=center>0.19624</TD>
+<TD align=center>0.19035</TD>
+<TD align=center>0.30833</TD>
+</TR>
+<TR>
+<Th><font>(!CLK * !SE * !GCLK)</font></Th>
+<TD align=center>0.49633</TD>
+<TD align=center>0.48615</TD>
+<TD align=center>0.60091</TD>
+</TR>
+<TR>
+<Th><font>(!CLK * !SE * !GCLK)</font></Th>
+<TD align=center>0.54450</TD>
+<TD align=center>0.53429</TD>
+<TD align=center>0.64908</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Passive power(fJ) for ENA falling (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH>
+<TH rowspan=2>When</TH>
+</TH><TH colspan=3>Power(fJ)</TH></TR><TR><TH>first</TH><TH>mid</TH><TH>last</TH></TR>
+<TR><TH rowspan=6>ICGx3_ASAP7_75t_R</TH>
+<Th><font>(CLK * SE) + (!CLK * SE * !GCLK)</font></Th>
+<TD align=center>0.00009</TD>
+<TD align=center>0.00003</TD>
+<TD align=center>0.00000</TD>
+</TR>
+<TR>
+<Th><font>(CLK * SE) + (!CLK * SE * !GCLK)</font></Th>
+<TD align=center>-0.07285</TD>
+<TD align=center>-0.07320</TD>
+<TD align=center>-0.07336</TD>
+</TR>
+<TR>
+<Th><font>(CLK * !SE)</font></Th>
+<TD align=center>0.22863</TD>
+<TD align=center>0.22815</TD>
+<TD align=center>0.35596</TD>
+</TR>
+<TR>
+<Th><font>(CLK * !SE)</font></Th>
+<TD align=center>0.06561</TD>
+<TD align=center>0.06444</TD>
+<TD align=center>0.19247</TD>
+</TR>
+<TR>
+<Th><font>(!CLK * !SE * !GCLK)</font></Th>
+<TD align=center>0.58315</TD>
+<TD align=center>0.57876</TD>
+<TD align=center>0.70712</TD>
+</TR>
+<TR>
+<Th><font>(!CLK * !SE * !GCLK)</font></Th>
+<TD align=center>0.53871</TD>
+<TD align=center>0.53410</TD>
+<TD align=center>0.66282</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Passive power(fJ) for SE rising (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH>
+<TH rowspan=2>When</TH>
+</TH><TH colspan=3>Power(fJ)</TH></TR><TR><TH>first</TH><TH>mid</TH><TH>last</TH></TR>
+<TR><TH rowspan=6>ICGx3_ASAP7_75t_R</TH>
+<Th><font>(CLK * ENA) + (!CLK * ENA * !GCLK)</font></Th>
+<TD align=center>-0.03050</TD>
+<TD align=center>-0.03222</TD>
+<TD align=center>-0.03295</TD>
+</TR>
+<TR>
+<Th><font>(CLK * ENA) + (!CLK * ENA * !GCLK)</font></Th>
+<TD align=center>0.07442</TD>
+<TD align=center>0.07324</TD>
+<TD align=center>0.07277</TD>
+</TR>
+<TR>
+<Th><font>(CLK * !ENA)</font></Th>
+<TD align=center>0.03119</TD>
+<TD align=center>0.02910</TD>
+<TD align=center>0.15084</TD>
+</TR>
+<TR>
+<Th><font>(CLK * !ENA)</font></Th>
+<TD align=center>0.23620</TD>
+<TD align=center>0.23420</TD>
+<TD align=center>0.35444</TD>
+</TR>
+<TR>
+<Th><font>(!CLK * !ENA * !GCLK)</font></Th>
+<TD align=center>0.49370</TD>
+<TD align=center>0.48759</TD>
+<TD align=center>0.60608</TD>
+</TR>
+<TR>
+<Th><font>(!CLK * !ENA * !GCLK)</font></Th>
+<TD align=center>0.58368</TD>
+<TD align=center>0.57727</TD>
+<TD align=center>0.69515</TD>
+</TR>
+</TABLE>
+<BR>
+<BR>
+<FONT><B>Passive power(fJ) for SE falling (conditional):</B></FONT>
+<TABLE BORDER=1 CELLSPACING=0 CELLPADDING=4 WIDTH=100%>
+<TR valign=middle><TH rowspan=2>Cell Name</TH>
+<TH rowspan=2>When</TH>
+</TH><TH colspan=3>Power(fJ)</TH></TR><TR><TH>first</TH><TH>mid</TH><TH>last</TH></TR>
+<TR><TH rowspan=6>ICGx3_ASAP7_75t_R</TH>
+<Th><font>(CLK * ENA) + (!CLK * ENA * !GCLK)</font></Th>
+<TD align=center>0.03445</TD>
+<TD align=center>0.03449</TD>
+<TD align=center>0.03452</TD>
+</TR>
+<TR>
+<Th><font>(CLK * ENA) + (!CLK * ENA * !GCLK)</font></Th>
+<TD align=center>-0.07217</TD>
+<TD align=center>-0.07239</TD>
+<TD align=center>-0.07251</TD>
+</TR>
+<TR>
+<Th><font>(CLK * !ENA)</font></Th>
+<TD align=center>0.26329</TD>
+<TD align=center>0.25899</TD>
+<TD align=center>0.38243</TD>
+</TR>
+<TR>
+<Th><font>(CLK * !ENA)</font></Th>
+<TD align=center>0.05630</TD>
+<TD align=center>0.05136</TD>
+<TD align=center>0.17537</TD>
+</TR>
+<TR>
+<Th><font>(!CLK * !ENA * !GCLK)</font></Th>
+<TD align=center>0.61780</TD>
+<TD align=center>0.61010</TD>
+<TD align=center>0.73270</TD>
+</TR>
+<TR>
+<Th><font>(!CLK * !ENA * !GCLK)</font></Th>
+<TD align=center>0.52948</TD>
+<TD align=center>0.52190</TD>
+<TD align=center>0.64477</TD>
+</TR>
+</TABLE>
+<BR>
+<DIV class=NOPRINT>
+<HR>
+<TABLE BORDER=0 WIDTH=100%>
+<TR>
+<TD ALIGN=LEFT><TABLE BORDER=5><TD><em><A hREF="ICGX2_ASAP7_75T_R.html">Prev (ICGX2_ASAP7_75T_R)</A></em></TD></TABLE>
+<TD ALIGN=RIGHT><TABLE BORDER=5><TD><em><A hREF="ICGX4DC_ASAP7_75T_R.html">Next (ICGX4DC_ASAP7_75T_R)</A></em></TD></TABLE>
+</TR></TABLE>
+</DIV>
+</BODY>
+</HTML>
